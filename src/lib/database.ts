@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { mockdata } from "../utils/faker";
 
 class Database {
   private static instance: Database;
@@ -12,6 +13,9 @@ class Database {
   public dbConnect = async () => {
     try {
       await mongoose.connect("mongodb://localhost:27017/successivedb");
+      console.log(mockdata());
+      
+      
       console.log("db connected successfully");
     } catch (error) {
       throw error;
