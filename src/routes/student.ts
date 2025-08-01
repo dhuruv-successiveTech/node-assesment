@@ -4,14 +4,11 @@ import student from "../controller/student";
 
 const studentRoute = express.Router();
 
-studentRoute.get("/",authMid.auth,student.getStudent)
-studentRoute.get("/",authMid.auth,student.addStudent)
-studentRoute.get("/:id",authMid.auth,student.deleteStudentById)
-studentRoute.get("/:id",authMid.auth,student.getStudentById)
-studentRoute.get("/:id",authMid.auth,student.updateStudentById)
-studentRoute.get("/",authMid.auth,student.studentRange)
+studentRoute.get("/", authMid.auth, student.getStudent);
+studentRoute.post("/", authMid.auth, student.addStudent);
+studentRoute.post("/:id", authMid.auth, student.deleteStudentById);
+studentRoute.post("/:id", authMid.auth, student.getStudentById);
+studentRoute.post("/:id", authMid.auth, student.updateStudentById);
+studentRoute.post("/", authMid.auth, student.studentRange);
 
-
-
-
-export default studentRoute
+export default studentRoute;
